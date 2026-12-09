@@ -1,13 +1,17 @@
-Subject: Ritangle Q21 and Q22 answers (U = 12, V = 17) + Q28 method
+Subject: Ritangle answers so far (Q21, Q22, Q24, Q26) + clues needed for Q28
 
 Hi Arda,
 
-Here are our answers for Q21 and Q22. For each one I checked every possible arrangement of the numbers with a short Python script, then confirmed the result a second, independent way.
+Here's where we are. For Q21 and Q22 I checked every possible arrangement of the numbers with a short Python script, then confirmed each result a second, independent way.
 
 ANSWERS
   Q21:  U = 12
   Q22:  V = 17
-  Q28:  beta still to do (we need X, Y, Z from Q24-26)
+  Q24:  12.605  (not double-checked, I don't have the question)
+  Q26:  3.927   (not double-checked, I don't have the question)
+  Q28:  waiting on the clues to Q24, Q25, Q26 and Q27
+
+We haven't been sent the clues for Q24-Q27. Q28 needs X, Y, Z from the Q24-26 clues, and the Stage 3 code needs alpha from the Q27 clue. If you can get hold of those clues (or the Q25 and Q27 questions), I'll finish Q28 and the Stage 3 code straight away. The method and code are ready below.
 
 -----------------------------------------------
 Q21  (A = 1, B = 14, C = 4)
@@ -43,7 +47,7 @@ Largest prime = 311, and sqrt(311) = 17.635..., so V = 17.
 Check: rebuilt each sequence term by term and tested primality two different ways.
 
 -----------------------------------------------
-Q28  (method ready, needs X, Y, Z)
+Q28  (method ready, needs X, Y, Z from the clues)
 -----------------------------------------------
 The three boxes are the angle at the bottom-left corner, the base next to it, and the side opposite it. That's the ambiguous (SSA) case, so one arrangement can give 0, 1 or 2 triangles:
   third side  s = c cos(theta) +/- sqrt(a^2 - c^2 sin^2(theta)),  keep s > 0
@@ -87,7 +91,7 @@ Output:
   Q21 max distance: 12.611852501889315   U = 12
   Q22 largest prime: 311   V = 17
 
-I'll send beta and the Stage 3 code as soon as we have X, Y, Z and the Q27 clue.
+Once we have the clues, it's just beta(X, Y, Z) plus alpha from Q27, rounded to 4 d.p.
 
 Cheers,
 Hugo
