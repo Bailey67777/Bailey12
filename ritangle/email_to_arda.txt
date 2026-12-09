@@ -1,0 +1,93 @@
+Subject: Ritangle Q21 and Q22 answers (U = 12, V = 17) + Q28 method
+
+Hi Arda,
+
+Here are our answers for Q21 and Q22. For each one I checked every possible arrangement of the numbers with a short Python script, then confirmed the result a second, independent way.
+
+ANSWERS
+  Q21:  U = 12
+  Q22:  V = 17
+  Q28:  beta still to do (we need X, Y, Z from Q24-26)
+
+-----------------------------------------------
+Q21  (A = 1, B = 14, C = 4)
+-----------------------------------------------
+Rewrite x/a + y/b = 1 as  bx + ay - ab = 0.
+Distance from the point (p, 0):  d = |b(p - a)| / sqrt(a^2 + b^2)
+
+  Point     Line              Distance
+  (1, 0)    x/14 + y/4 = 1     3.5714
+  (1, 0)    x/4 + y/14 = 1     2.8846
+  (14, 0)   x/1 + y/4 = 1     12.6119   <-- largest
+  (14, 0)   x/4 + y/1 = 1      2.4254
+  (4, 0)    x/1 + y/14 = 1     2.9924
+  (4, 0)    x/14 + y/1 = 1     0.7125
+
+Largest = 4 x 13 / sqrt(17) = 52/sqrt(17) = 12.6119..., so U = 12.
+Check: also worked out each distance from the foot of the perpendicular (vector projection). All six match.
+
+-----------------------------------------------
+Q22  (D = 17, E = 5, F = 19)
+-----------------------------------------------
+nth term = first term + (n - 1) x common difference
+
+  First  Diff  Position  Term            Prime?
+  17     5     19        107             yes
+  17     19    5          93 = 3 x 31    no
+  5      17    19        311             yes   <-- largest
+  5      19    17        309 = 3 x 103   no
+  19     17    5          87 = 3 x 29    no
+  19     5     17         99 = 9 x 11    no
+
+Largest prime = 311, and sqrt(311) = 17.635..., so V = 17.
+Check: rebuilt each sequence term by term and tested primality two different ways.
+
+-----------------------------------------------
+Q28  (method ready, needs X, Y, Z)
+-----------------------------------------------
+The three boxes are the angle at the bottom-left corner, the base next to it, and the side opposite it. That's the ambiguous (SSA) case, so one arrangement can give 0, 1 or 2 triangles:
+  third side  s = c cos(theta) +/- sqrt(a^2 - c^2 sin^2(theta)),  keep s > 0
+  area = (1/2) c s sin(theta)
+Try all 6 arrangements, keep every valid triangle, and beta is the smallest area.
+Stage 3 code = alpha + beta to 4 d.p. (alpha comes from Q27, which uses U and V).
+
+-----------------------------------------------
+CODE (Python)
+-----------------------------------------------
+from itertools import permutations
+from math import sqrt, isqrt, sin, cos, radians
+
+# Q21: A=1, B=14, C=4
+A, B, C = 1, 14, 4
+d = max(abs(b*(p - a)) / sqrt(a*a + b*b) for p, a, b in permutations([A, B, C]))
+print("Q21 max distance:", d, "  U =", int(d))
+
+# Q22: D=17, E=5, F=19
+D, E, F = 17, 5, 19
+def is_prime(n):
+    return n > 1 and all(n % k for k in range(2, isqrt(n) + 1))
+terms = [a1 + (n - 1)*dd for a1, dd, n in permutations([D, E, F])]
+P = max(t for t in terms if is_prime(t))
+print("Q22 largest prime:", P, "  V =", isqrt(P))
+
+# Q28: beta = smallest area (enter X, Y, Z when known)
+def beta(X, Y, Z):
+    areas = []
+    for t, c, a in permutations([X, Y, Z]):      # angle, base, opposite side
+        T = radians(t)
+        disc = a*a - (c*sin(T))**2
+        if disc < 0:
+            continue
+        for s in {c*cos(T) + sqrt(disc), c*cos(T) - sqrt(disc)}:
+            if s > 0:
+                areas.append(0.5*c*s*sin(T))
+    return min(areas)
+
+Output:
+  Q21 max distance: 12.611852501889315   U = 12
+  Q22 largest prime: 311   V = 17
+
+I'll send beta and the Stage 3 code as soon as we have X, Y, Z and the Q27 clue.
+
+Cheers,
+Hugo
