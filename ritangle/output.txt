@@ -1,0 +1,23 @@
+Q21: point (p,0), line x/a + y/b = 1
+  p   a   b     distance        check
+  1  14   4     3.571375     3.571375
+  1   4  14     2.884572     2.884572
+ 14   1   4    12.611853    12.611853
+ 14   4   1     2.425356     2.425356
+  4   1  14     2.992376     2.992376
+  4  14   1     0.712470     0.712470
+Largest distance = 12.611853 at point (14,0), line x/1 + y/4 = 1  (exactly 52/sqrt(17))
+U = 12
+
+Q22: term_n = first + (n - 1) * difference
+first  diff   n   term  prime?
+   17     5  19    107  True
+   17    19   5     93  False
+    5    17  19    311  True
+    5    19  17    309  False
+   19    17   5     87  False
+   19     5  17     99  False
+Largest prime = 311, sqrt = 17.635192
+V = 17
+
+Q28: run again as  python3 q21_q22_q28.py X Y Z  once X, Y, Z are known.
