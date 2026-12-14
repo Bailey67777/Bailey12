@@ -58,3 +58,15 @@ After Session 1, bring:
 - posture clips (side and front, before and after)
 
 Then adjust the sets, rest and progressions and make Session 2 in the same green layout. Write the superset pairs in plain words ("7 then 8, back and forth"), not ABCD labels.
+
+## Handover log
+- 2026-12-14: Hugo opened "Workout Session 3". Still no Session 1 results reported, so nothing changed: the routine, rest times and `session-1` sheet above are still current. Next step is unchanged: wait for the Session 1 report, then make the next sheet.
+
+## Handover rule (for every chat)
+When the chat gets long, or Hugo says something like "new chat called Workout Session N":
+1. Update this file with everything new (results, changes, the latest sheet).
+2. Commit and push to this same branch.
+3. Create a new session on the same repo and branch, titled as he says, telling it to read `workout/PLAN.md` and follow this rule.
+4. Tell him the new chat's name.
+
+General fitness topic: give Hugo straight answers, no Socratic questioning, no A-level mentions.
