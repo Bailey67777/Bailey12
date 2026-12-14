@@ -2,10 +2,10 @@
 import html, sys
 OUT = sys.argv[1]; NUM = sys.argv[2] if len(sys.argv) > 2 else "1"
 W = [(1,"Rooted calf raise","2 × 12, slow","Whole ball of foot, inner ankle bones high"),
- (2,"Pogo hops","3 × 20","Stiff ankles, bounce off the balls of the feet"),
+ (2,"Pogo hops","3 × 20","Off the mat, on the grass. Stiff ankles, springy"),
  (3,"Squat to hinge","6 slow","Deep squat, then hips back into a hinge"),
  (4,"Cat and cow","8 slow","One vertebra at a time"),
- (5,"Floor posture lie","10 breaths","Knees bent, back lengthens onto the mat"),
+ (5,"Floor posture lie","10 breaths","Knees bent, hoodie under head, back lengthens"),
  (6,"Band pull-apart","2 × 12","Ribs up, shoulders down, hold last rep 5 breaths")]
 S = [(7,"Push-ups",3,"Straight body, chest to a fist off the mat"),
  (8,"Band row",3,"Band round feet, hands to lower ribs"),
