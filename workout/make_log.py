@@ -10,7 +10,7 @@ W = [(1,"Rooted calf raise","2 × 12, slow","Whole ball of foot, inner ankle bon
 S = [(7,"Push-ups",3,"Straight body, chest to a fist off the mat"),
  (8,"Band row",3,"Band round feet, hands to lower ribs"),
  (9,"Band shoulder press",3,"Stand on band, press to lockout, ribs down"),
- (10,"Pull-ups",3,"No bar: band pull-aparts with a stronger band"),
+ (10,"Band pulldown",3,"Band overhead, pull apart and down to upper chest"),
  (11,"Split squat, each leg",3,"Back knee straight down to nearly the mat"),
  (12,"One-leg RDL, each leg",2,"Band under foot, hinge slowly, back long"),
  (13,"Band lateral raise",2,"Out to shoulder height, lower slowly"),
