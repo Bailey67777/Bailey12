@@ -1,0 +1,60 @@
+# Outdoor workout plan: where things stand
+
+Read this first in a new chat to pick up the plan.
+
+## Setup
+- Outside, on a yoga mat on a grass field. Resistance bands only: no weights, no wall, no pull-up bar.
+- Cardio is done elsewhere, so the 45 minutes has none.
+- Goals: muscle and aesthetics, better sleep, posture (GOATA, fascia and Alexander Technique ideas).
+- Same full-body routine every session, logged on a printed A4 sheet, one per session.
+
+## Files
+- `session-1.html` / `session-1.pdf`: the current one-page green log.
+- `make_log.py`: makes the log. Run `python3 make_log.py OUT.html NUM`.
+- `outside-session.html`: older photo sheet. It is out of date and still has pull-ups at #10.
+
+## Exercises
+**Warm-up**
+1. Rooted calf raise
+2. Pogo hops (on the grass, not the mat)
+3. Squat to hinge
+4. Cat-cow
+5. Floor posture lie (folded hoodie under the head instead of books, about 2–5 cm)
+6. Band pull-apart
+
+**Strength** (stop about 2 reps short of failure and write the reps down)
+7. Push-ups
+8. Band row
+9. Band shoulder press
+10. Band pulldown (looped band overhead; replaces pull-ups)
+11. Split squat
+12. One-leg RDL
+13. Band lateral raise
+14. Band curl
+15. Close-grip push-ups
+
+**Wind-down**
+16. Superman
+17. Plank
+18. Neck push
+19. Child's pose breathing
+
+## Rest and supersets
+- Supersets: 7+8, 9+10, 12+13 and 14+15. Do one set of each exercise in the pair, then rest about 75 s. Exercise 11 is done on its own.
+- Rest without supersets:
+  - 90 s between sets for 7–11
+  - 60 s between sets for 12–15
+  - about 60 s between exercises
+- Warm-up and wind-down: no rest, except 20–30 s between sets of pogo hops.
+- The wind-down stays in, for sleep and posture.
+
+## Demo playlist (one video for each number, 1–19)
+https://www.youtube.com/watch_videos?video_ids=gUEffJQ2IdU,lz6BM6WyJ0k,A3OG_oBfMFU,LIVJZZyZ2qM,NhxMNou1Tfo,osRimvxXlKQ,IODxDxX7oi4,whSXi-EXbqI,Zli1UXH9ZeE,eLYR0_GwLNA,hXpGSa5HYqY,AKSgIDXCO34,yfNg5sFndbw,AaA7Yj3zHiU,F1Lq9LnyvVc,J9zXkxUAfUA,3QZlgJ40LfU,WnKcq1Uh8m4,kH12QrSGedM
+
+## Next step
+After Session 1, bring:
+- start and finish times
+- reps for each set
+- posture clips (side and front, before and after)
+
+Then adjust the sets, rest and progressions and make Session 2 in the same green layout. Write the superset pairs in plain words ("7 then 8, back and forth"), not ABCD labels.
