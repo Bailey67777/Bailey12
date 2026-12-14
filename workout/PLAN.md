@@ -66,6 +66,8 @@ Then adjust the sets, rest and progressions and make Session 2 in the same green
 ## Handover log
 - 2026-12-14: Hugo opened "Workout Session 3". Still no Session 1 results reported, so nothing changed: the routine, rest times and `session-1` sheet above are still current. Next step is unchanged: wait for the Session 1 report, then make the next sheet.
 
+- 2026-12-14 (Workout Session 3): Hugo lost his bands. Six band exercises swapped for bodyweight ones (see the list above) and `session-1` remade. Still waiting for his Session 1 report.
+
 ## Handover rule (for every chat)
 When the chat gets long, or Hugo says something like "new chat called Workout Session N":
 1. Update this file with everything new (results, changes, the latest sheet).
