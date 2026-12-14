@@ -66,7 +66,7 @@ Then adjust the sets, rest and progressions and make Session 2 in the same green
 When the chat gets long, or Hugo says something like "new chat called Workout Session N":
 1. Update this file with everything new (results, changes, the latest sheet).
 2. Commit and push to this same branch.
-3. Create a new session on the same repo and branch, titled as he says, telling it to read `workout/PLAN.md` and follow this rule.
+3. The new chat must sit under the "45 Minutes" chat (session_011VGwxi86PTpZPQdndF6Z9h), never under the current workout chat. So don't call create_session yourself: send_message to the "45 Minutes" session asking it to create the new session on the same repo and branch, titled as Hugo says (usually "Workout Session N"; he trains about twice a week), with a prompt telling it to read `workout/PLAN.md` and follow this rule. Check with get_session that its parent is "45 Minutes".
 4. Tell him the new chat's name.
 
 General fitness topic: give Hugo straight answers, no Socratic questioning, no A-level mentions.
