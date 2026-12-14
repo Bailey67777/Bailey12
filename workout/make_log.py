@@ -31,26 +31,26 @@ page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Ses
 @page {{ size: A4; margin: 0; }}
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 body {{ font-family: "Liberation Sans", Arial, sans-serif; color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
-.page {{ width: 210mm; height: 297mm; padding: 10mm 13mm 10mm; display: flex; flex-direction: column; }}
+.page {{ width: 210mm; height: 297mm; padding: 12mm 13mm 18mm; display: flex; flex-direction: column; }}
 .top {{ display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 5mm; }}
-h1 {{ font-size: 26pt; font-weight: bold; }}
+h1 {{ font-size: 26pt; font-weight: bold; border-left: 3mm solid #1e5a3a; padding-left: 3mm; line-height: 1; }}
 .meta {{ font-size: 10.5pt; line-height: 1; row-gap: 2mm; }}
 .meta b {{ font-weight: normal; padding-bottom: 1.6mm; }}
 .meta {{ display: grid; grid-template-columns: auto 38mm; column-gap: 2mm; align-items: end; }}
 .meta span {{ border-bottom: .7pt solid #000; height: 5mm; margin-bottom: 1.6mm; }}
 table {{ width: 100%; border-collapse: collapse; flex: 1; }}
-td, th {{ border: .7pt solid #000; padding: 1.2mm 2mm; vertical-align: middle; }}
-th {{ font-size: 9pt; font-weight: bold; text-align: center; background: #e6e6e6; }}
+td, th {{ border: .7pt solid #1b1b1b; padding: .8mm 2mm; vertical-align: middle; }}
+th {{ font-size: 9pt; font-weight: bold; text-align: center; background: #dcebe1; color: #1e5a3a; }}
 th.l {{ text-align: left; }}
-.n {{ width: 8mm; text-align: center; font-weight: bold; font-size: 11pt; }}
+.n {{ width: 8mm; text-align: center; font-weight: bold; font-size: 11pt; color: #1e5a3a; }}
 .nm b {{ font-size: 11pt; }}
 .nm small {{ font-size: 8pt; color: #444; }}
 .do {{ width: 24mm; font-size: 9.5pt; }}
 .c {{ width: 16mm; }}
-.x {{ background: #ededed; }}
+.x {{ background: #eef5f0; }}
 .tickc {{ text-align: center; }}
-.sq {{ display: inline-block; width: 4.5mm; height: 4.5mm; border: .7pt solid #000; }}
-.sec td {{ background: #000; color: #fff; font-weight: bold; font-size: 9.5pt; padding: 1.3mm 2mm; }}
+.sq {{ display: inline-block; width: 4.5mm; height: 4.5mm; border: .9pt solid #1e5a3a; }}
+.sec td {{ background: #1e5a3a; color: #fff; font-weight: bold; font-size: 9.5pt; padding: 1.3mm 2mm; }}
 </style></head><body><div class="page">
 <div class="top"><h1>Session {NUM}</h1>
 <div class="meta"><b>Date</b><span></span><b>Start time</b><span></span><b>Finish time</b><span></span></div></div>
