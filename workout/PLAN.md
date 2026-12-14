@@ -3,7 +3,7 @@
 Read this first in a new chat to pick up the plan.
 
 ## Setup
-- Outside, on a yoga mat on a grass field. Resistance bands only: no weights, no wall, no pull-up bar.
+- Outside, on a yoga mat on a grass field. Bodyweight only: Hugo lost his bands (Dec 2026), and there are no weights, no wall and no pull-up bar. A hoodie is the only prop.
 - Cardio is done elsewhere, so the 45 minutes has none.
 - Goals: muscle and aesthetics, better sleep, posture (GOATA, fascia and Alexander Technique ideas).
 - Same full-body routine every session, logged on a printed A4 sheet, one per session.
@@ -20,17 +20,17 @@ Read this first in a new chat to pick up the plan.
 3. Squat to hinge
 4. Cat-cow
 5. Floor posture lie (folded hoodie under the head instead of books, about 2–5 cm)
-6. Band pull-apart
+6. Scap push-ups (was band pull-apart)
 
 **Strength** (stop about 2 reps short of failure and write the reps down)
 7. Push-ups
-8. Band row
-9. Band shoulder press
-10. Band pulldown (looped band overhead; replaces pull-ups)
+8. Reverse snow angels (was band row)
+9. Pike push-ups (was band shoulder press)
+10. Prone lat pull (was band pulldown, which replaced pull-ups)
 11. Split squat
 12. One-leg RDL
-13. Band lateral raise
-14. Band curl
+13. Prone Y-T raise (was band lateral raise)
+14. Hoodie curl hold (was band curl)
 15. Close-grip push-ups
 
 **Wind-down**
@@ -49,7 +49,11 @@ Read this first in a new chat to pick up the plan.
 - The wind-down stays in, for sleep and posture.
 
 ## Demo playlist (one video for each number, 1–19)
+Out of date for 6, 8, 9, 10, 13 and 14: those videos still show the band versions.
 https://www.youtube.com/watch_videos?video_ids=gUEffJQ2IdU,lz6BM6WyJ0k,A3OG_oBfMFU,LIVJZZyZ2qM,NhxMNou1Tfo,osRimvxXlKQ,IODxDxX7oi4,whSXi-EXbqI,Zli1UXH9ZeE,eLYR0_GwLNA,hXpGSa5HYqY,AKSgIDXCO34,yfNg5sFndbw,AaA7Yj3zHiU,F1Lq9LnyvVc,J9zXkxUAfUA,3QZlgJ40LfU,WnKcq1Uh8m4,kH12QrSGedM
+
+## If he gets new bands
+Put the band versions back for 6, 8, 10, 13 and 14 (rows and pulldowns load the back far better). Keep pike push-ups at 9 either way.
 
 ## Next step
 After Session 1, bring:

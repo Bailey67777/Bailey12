@@ -6,15 +6,15 @@ W = [(1,"Rooted calf raise","2 × 12, slow","Whole ball of foot, inner ankle bon
  (3,"Squat to hinge","6 slow","Deep squat, then hips back into a hinge"),
  (4,"Cat and cow","8 slow","One vertebra at a time"),
  (5,"Floor posture lie","10 breaths","Knees bent, hoodie under head, back lengthens"),
- (6,"Band pull-apart","2 × 12","Ribs up, shoulders down, hold last rep 5 breaths")]
+ (6,"Scap push-ups","2 × 10","Arms straight, let chest sink, then push the mat away")]
 S = [(7,"Push-ups",3,"Straight body, chest to a fist off the mat"),
- (8,"Band row",3,"Band round feet, hands to lower ribs"),
- (9,"Band shoulder press",3,"Stand on band, press to lockout, ribs down"),
- (10,"Band pulldown",3,"Band overhead, pull apart and down to upper chest"),
+ (8,"Reverse snow angels",3,"Face down, arms off the mat, sweep hips to overhead, slow"),
+ (9,"Pike push-ups",3,"Hips high, head down between hands, elbows back"),
+ (10,"Prone lat pull",3,"Face down, arms overhead, pull elbows to ribs, hold 2 s"),
  (11,"Split squat, each leg",3,"Back knee straight down to nearly the mat"),
- (12,"One-leg RDL, each leg",2,"Band under foot, hinge slowly, back long"),
- (13,"Band lateral raise",2,"Out to shoulder height, lower slowly"),
- (14,"Band curl",2,"Elbows pinned, squeeze at the top"),
+ (12,"One-leg RDL, each leg",2,"Hinge slowly, 3 s down, back long, hips level"),
+ (13,"Prone Y-T raise",2,"Face down, thumbs up, lift arms into Y then T, hold 2 s"),
+ (14,"Hoodie curl hold",2,"Sit, hoodie round feet, curl hard to 90°, hold 15 s"),
  (15,"Close-grip push-ups",2,"Hands close, elbows brush your sides")]
 D = [(16,"Superman","2 × 10","Lift arms, chest and legs, hold 1 breath"),
  (17,"Plank","2 × 5 breaths","Straight line, glutes squeezed"),
